@@ -1,0 +1,102 @@
+/* [project]/src/app/globals.css [app-client] (css) */
+@tailwindcss base;
+
+@tailwindcss components;
+
+@tailwindcss utilities;
+
+:root {
+  --background: #fff;
+  --foreground: #171717;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #fff;
+  box-shadow: 0 4px 6px #0000001a;
+  padding: 1rem;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 50;
+}
+
+.sidebar {
+  background-color: #1f2937;
+  color: #fff;
+  width: 16rem;
+  min-height: 100vh;
+  padding: 1rem;
+  position: fixed;
+}
+
+.btn-primary {
+  background-color: #2563eb;
+  color: #fff;
+  padding: .5rem 1rem;
+  border-radius: .375rem;
+  transition: background-color .2s ease-in-out;
+}
+
+.btn-primary:hover {
+  background-color: #1e40af;
+}
+
+.btn-secondary {
+  background-color: #6b7280;
+  color: #fff;
+  padding: .5rem 1rem;
+  border-radius: .375rem;
+  transition: background-color .2s ease-in-out;
+}
+
+.btn-secondary:hover {
+  background-color: #4b5563;
+}
+
+.input {
+  width: 100%;
+  padding: .5rem;
+  border: 1px solid #d1d5db;
+  border-radius: .375rem;
+  outline: none;
+}
+
+.input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px #2563eb80;
+}
+
+.card {
+  background-color: #fff;
+  box-shadow: 0 4px 6px #0000001a;
+  padding: 1rem;
+  border-radius: .5rem;
+  border: 1px solid #e5e7eb;
+}
+
+/*# sourceMappingURL=src_app_globals_b52d8e88.css.map*/
